@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Desktop application for converting files between supported formats.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
